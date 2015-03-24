@@ -1,6 +1,6 @@
 ### Apple
 
-- [[How to _eat_ an apple]]
+- [[How to eat an apple?]]
 
 #### Banana
 

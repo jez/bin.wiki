@@ -1,5 +1,4 @@
 ### Apple
-
 - - -
 
 - [[How to eat an apple?]]

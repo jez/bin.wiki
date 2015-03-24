@@ -1,4 +1,4 @@
-- [Apple](/Apple)
-  - [How to eat an apple](/Apple/how-to-eat-an-apple.md)
-- [Banana](/Banana)
-  - [Bananas are good](/Banana/bananas-are-good.md)
+- [[Apple]]
+  - [[How to eat an apple]]
+- [[Banana]]
+  - [[Bananas are good]]

@@ -1,4 +1,4 @@
 - [Apple](/Apple)
   - [How to eat an apple](/Apple/how-to-eat-an-apple.md)
-- [Banana][/Apple]
+- [Banana](/Banana)
   - [Bananas are good](/Banana/bananas-are-good.md)

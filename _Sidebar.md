@@ -1,4 +1,7 @@
-- [[Apple]]
-  - [[How to eat an apple]]
-- [[Banana]]
-  - [[Bananas are good]]
+#### Apple
+
+- [[How to eat an apple]]
+
+#### Banana
+
+- [[Bananas are good]]
